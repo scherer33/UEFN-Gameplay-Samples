@@ -1,0 +1,33 @@
+# UEFN / Unreal Editor project files
+*.uproject
+*.uprojectdirs
+
+# Unreal build and intermediate output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Content saved by the editor (cache, autosaves, cooked)
+.uefn/
+*.uefnprod
+*.uasset.bak
+*.umap.bak
+
+# Local/version-control settings
+.vscode/
+.idea/
+*.sln
+*.suo
+*.userAZSortedProductions
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# OS junk
+.DS_Store
+Thumbs.db
