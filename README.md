@@ -20,7 +20,12 @@ A complete multiplayer game mode covering core mechanic design:
 - Match Timer
 - Respawn System
 
+The mode ships as working Verse code in [`Verse/CTF/`](Verse/CTF/) — a single
+`creative_device` game mode plus focused service classes for teams, scoring,
+flags and respawns.
+
 [Read the full Capture The Flag design →](docs/CaptureTheFlag.md)
+[Browse the Verse implementation →](Verse/CTF/README.md)
 
 ---
 
@@ -69,7 +74,7 @@ This repository demonstrates:
 
 ```
 docs/        Architecture and design documentation
-Verse/       Gameplay scripts
+Verse/CTF/   Capture The Flag game mode (Verse)
 Devices/     Device configurations
 Maps/        Gameplay layouts and map designs
 ```
